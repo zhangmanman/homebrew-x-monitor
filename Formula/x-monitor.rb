@@ -5,21 +5,21 @@
 class XMonitor < Formula
   desc "Push new X posts from monitored accounts to WeCom, Feishu, or any webhook"
   homepage "https://github.com/zhangmanman/x-monitor"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/zhangmanman/x-monitor/releases/download/v0.1.4/x-monitor_0.1.4_darwin_amd64.tar.gz"
-      sha256 "62f620b8f92a52f6d1e7ecd8f63744e5371cf9d1e157820ae43bd9fbae8d977b"
+      url "https://github.com/zhangmanman/x-monitor/releases/download/v0.1.5/x-monitor_0.1.5_darwin_amd64.tar.gz"
+      sha256 "5ab8b8af7beb6ef4f114b7008e15227489f454cf7fee32abeb6d35ca8d49dc75"
 
       define_method(:install) do
         bin.install "x-monitor"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/zhangmanman/x-monitor/releases/download/v0.1.4/x-monitor_0.1.4_darwin_arm64.tar.gz"
-      sha256 "d6beab17aaa9a44adf1c206f1bb2945b4427a5ae5b1d5f25264b47e5ee5effb4"
+      url "https://github.com/zhangmanman/x-monitor/releases/download/v0.1.5/x-monitor_0.1.5_darwin_arm64.tar.gz"
+      sha256 "d08479581c72bc08ac54232d85e9a3b555500e315a9383369166e8d5c1bceeaa"
 
       define_method(:install) do
         bin.install "x-monitor"
@@ -29,15 +29,15 @@ class XMonitor < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zhangmanman/x-monitor/releases/download/v0.1.4/x-monitor_0.1.4_linux_amd64.tar.gz"
-      sha256 "b04eeb07bae217c1a064f09055f954026a07a56ea57cb1c1dcfb7bb6d2f3b842"
+      url "https://github.com/zhangmanman/x-monitor/releases/download/v0.1.5/x-monitor_0.1.5_linux_amd64.tar.gz"
+      sha256 "5ab6604f2faff7131e56da03932af10045c6ffc287a4985859ae783b0fe2dfd7"
       define_method(:install) do
         bin.install "x-monitor"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zhangmanman/x-monitor/releases/download/v0.1.4/x-monitor_0.1.4_linux_arm64.tar.gz"
-      sha256 "0fad48ae932644f1e4fc8584b26f8c9b0c76b2033885d7c46de771c331a2d8db"
+      url "https://github.com/zhangmanman/x-monitor/releases/download/v0.1.5/x-monitor_0.1.5_linux_arm64.tar.gz"
+      sha256 "0796950ac1d5f352497067dadbc68eacfcc69e7b727db09c40db0a7c55dc5ffb"
       define_method(:install) do
         bin.install "x-monitor"
       end
